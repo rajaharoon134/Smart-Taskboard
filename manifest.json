@@ -1,0 +1,9 @@
+{
+  "name": "Taskboard Pro",
+  "short_name": "Taskboard",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e131b",
+  "theme_color": "#3556e6",
+  "description": "Real-time task manager and alert workspace developed by Raja Haroon Nazir."
+}
